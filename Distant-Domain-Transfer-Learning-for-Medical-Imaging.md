@@ -29,5 +29,6 @@ Why pre-process images:
 
 Structure of the ResUnet:
 - It contains two feature extraction parts: 
+-- I 
 
 
