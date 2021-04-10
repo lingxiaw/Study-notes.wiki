@@ -28,7 +28,10 @@ Why pre-process images:
 - A small data set for training cen lead to a over-fitting for a deep neural network. 
 
 Structure of the ResUnet:
-- It contains two feature extraction parts: 
--- I 
+- It contains two feature extraction parts:
+  - Four convolutional layers with down-sampling and four deconvolutional layers with up-sampling
+  - Apply the dropout layers to prevent over-fitting
+  - Adopt skip-connection to prevent two main problems in the training process: gradient explode and gradient disappear
+  - Implement a single skip-connection to form convolutional and deconvolutional blocks
 
 
