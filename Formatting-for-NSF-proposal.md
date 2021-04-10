@@ -1,0 +1,2 @@
+![Proposal Structure](https://user-images.githubusercontent.com/19678358/114256004-2b3c3c00-9985-11eb-880e-609c1b697db7.png)
+![Format requirement](https://user-images.githubusercontent.com/19678358/114256009-2d9e9600-9985-11eb-9f3a-07aff9ed2d4b.png)
